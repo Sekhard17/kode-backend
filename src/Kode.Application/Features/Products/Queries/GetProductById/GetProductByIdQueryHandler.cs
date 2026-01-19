@@ -53,17 +53,16 @@ public class GetProductByIdQueryHandler : IRequestHandler<GetProductByIdQuery, R
 
 public class GetProductBySlugQueryHandler : IRequestHandler<GetProductBySlugQuery, Result<ProductDto>>
 {
-    private readonly IRepository<Product> _productRepository;
+    private readonly IProductRepository _productRepository;
 
-    public GetProductBySlugQueryHandler(IRepository<Product> productRepository)
+    public GetProductBySlugQueryHandler(IProductRepository productRepository)
     {
         _productRepository = productRepository;
     }
 
     public async Task<Result<ProductDto>> Handle(GetProductBySlugQuery request, CancellationToken cancellationToken)
     {
-        var product = await _productRepository.FirstOrDefaultAsync(
-            p => p.Slug == request.Slug, cancellationToken);
+        var product = await _productRepository.GetBySlugWithDetailsAsync(request.Slug, cancellationToken);
 
         if (product == null)
         {

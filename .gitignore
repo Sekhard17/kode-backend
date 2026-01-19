@@ -1,0 +1,80 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+.vscode/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+
+# ASP.NET
+ScaffoldingReadMe.txt
+
+# Windows
+[Tt]humbs.db
+*.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Backup & temp
+*~
+*.bak
+*.tmp
+*.temp
+*.log
+
+# dotenv files (IMPORTANT: contains secrets)
+.env
+.env.*
+*.env
+appsettings.Development.json
+appsettings.Local.json
+
+# User secrets
+secrets.json
+
+# Entity Framework Migrations (keep tracked, but ignore local db)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+PublishOutput/

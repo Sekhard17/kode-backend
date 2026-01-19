@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kode.API/Kode.API.csproj" />
+    <Project Path="src/Kode.Application/Kode.Application.csproj" />
+    <Project Path="src/Kode.Domain/Kode.Domain.csproj" />
+    <Project Path="src/Kode.Infrastructure/Kode.Infrastructure.csproj" />
+  </Folder>
+</Solution>
